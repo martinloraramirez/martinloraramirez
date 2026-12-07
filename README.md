@@ -7,7 +7,7 @@ Hola, soy Nicolas Lora 👋
 * 🚀 **Enfoque Profesional:** Me enfoco en crear soluciones tecnológicas integrales, combinando desarrollo de software escalable con infraestructura robusta y segura para optimizar procesos y operaciones empresariales.
 
 ## Contacto
-[![Ver mi CV](https://img.shields.io/badge/Ver_mi_CV-PDF-DC3545?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/martinloraramirez/CV-NICO/blob/main/NOMBRE_DE_TU_CV.pdf)
+[![Ver mi CV](https://img.shields.io/badge/Ver_mi_CV-PDF-DC3545?style=for-the-badge)](https://github.com/martinloraramirez/CV-NICO/blob/main/CV%202026%20Nicolas%20Lora%20Ramirez%20p.pdf)
 * 📧 Email: nlora@itcloud.pe
 * 📱 Teléfono: +51 912 767 005
 * 🌐 Pagina Web: https://mnlr.itcloud.pe
