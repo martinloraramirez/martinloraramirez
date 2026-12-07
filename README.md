@@ -8,9 +8,8 @@ Hola, soy Nicolas Lora 👋
 
 ## Contacto
 - 📄 **CV:** [Ver mi CV (PDF)](https://github.com/martinloraramirez/CV-NICO/blob/main/CV%202026%20Nicolas%20Lora%20Ramirez%20p.pdf)
-* 📧 Email: nlora@itcloud.pe
+* 📧 Email: martin9817.mr@gmail.com
 * 📱 Teléfono: +51 912 767 005
-* 🌐 Pagina Web: https://mnlr.itcloud.pe
 ## 🚀 Tecnologías y Herramientas
 
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio_2022-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
